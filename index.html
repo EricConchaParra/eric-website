@@ -4,16 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eric Concha — Software Project Manager & Coach</title>
+    <title>Eric Concha — Gestión de proyectos de software</title>
     <meta name="description"
-        content="¿Buscas mejorar tus proyectos de software o liderar mejor a tu equipo? Te ayudo con agilidad, coaching y liderazgo práctico que da resultados">
+        content="Eric Concha ayuda a equipos de software distribuidos a ordenar prioridades, detectar riesgos y dar visibilidad a sus clientes.">
     <meta name="author" content="Eric Concha">
     <meta name="creator" content="Eric Concha">
     <meta name="publisher" content="Eric Concha">
     <link rel="canonical" href="https://ericconcha.com/">
-    <meta property="og:title" content="Eric Concha — Software Project Manager & Coach">
+    <meta property="og:title" content="Eric Concha — Gestión de proyectos de software">
     <meta property="og:description"
-        content="Ayudo a profesionales y organizaciones a alcanzar la excelencia en la entrega de software a través de metodologías ágiles, liderazgo y coaching.">
+        content="Ayudo a equipos de software distribuidos a ordenar prioridades, detectar riesgos y dar visibilidad a sus clientes.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ericconcha.com/">
     <meta property="og:image" content="https://ericconcha.com/images/eric-perfil2024.jpeg">
@@ -58,191 +58,35 @@
             <div class="nav-logo">
                 <img src="images/logos/ec-logo-white.png" alt="Eric Concha Logo">
             </div>
-            <ul class="nav-menu">
+            <ul class="nav-menu" id="site-menu">
                 <li><a href="#home">Inicio</a></li>
-                <li><a href="#about">Sobre Mí</a></li>
-                <li><a href="#coaching">Coaching</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#portfolio">Proyectos</a></li>
+                <li><a href="#about">Sobre mí</a></li>
                 <li><a href="#herramientas">Herramientas</a></li>
                 <li><a href="#testimonios">Testimonios</a></li>
                 <li><a href="#contacto" class="nav-cta">Conversemos</a></li>
             </ul>
-            <div class="nav-toggle">
+            <button type="button" class="nav-toggle" aria-label="Menú" aria-controls="site-menu"
+                aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
         </div>
     </nav>
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-background">
-            <div class="hero-gradient"></div>
-        </div>
         <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <div class="hero-badge">
-                        <span>✨ Líder de Projectos de Software</span>
-                    </div>
-                    <h1>
-                        Hola, soy <span class="text-gradient">Eric Concha</span>
-                    </h1>
-                    <p class="hero-subtitle">Software Project Manager • Product Owner • Coach de Equipos Remotos</p>
-                    <p class="hero-description">
-                        Ayudo a profesionales y organizaciones a alcanzar la excelencia en la entrega de software de
-                        alto valor,
-                        a través de metodologías ágiles, liderazgo centrado en las personas y coaching personalizado.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="https://tally.so/r/9q18X1" class="btn-primary">
-                            <span>Conversemos</span>
-                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                                <path d="M4.16667 10H15.8333M15.8333 10L10.8333 5M15.8333 10L10.8333 15"
-                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" />
-                            </svg>
-                        </a>
-                        <a href="https://www.linkedin.com/in/ericconcha/" class="btn-secondary">
-                            <span>Ver LinkedIn</span>
-                        </a>
-                    </div>
-                    <div class="hero-stats">
-                        <div class="stat">
-                            <span class="stat-number">12+</span>
-                            <span class="stat-label">Años de experiencia</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">50+</span>
-                            <span class="stat-label">Proyectos exitosos</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">1000+</span>
-                            <span class="stat-label">Usuarios impactados</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <div class="image-container">
-                        <img src="images/ericConcha-founder.png" alt="Eric Concha Project Manager">
-                        <div class="image-glow"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="hero-scroll" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">
-            <span>Descubre más</span>
-            <div class="scroll-indicator">
-                <div class="scroll-arrow"></div>
-                <div class="scroll-arrow"></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Sobre Mí</h2>
-                <p class="section-subtitle">Más de una década transformando equipos y proyectos de software</p>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>
-                        Más de doce años fomentando la innovación y la eficiencia en cada proyecto de software que
-                        lidero. A lo largo de mi carrera he tenido el privilegio de gestionar más de 50 iniciativas
-                        para clientes de Estados Unidos y América Latina: desde el diseño y lanzamiento de una
-                        plataforma de IA en Gloria AI hasta la optimización de operaciones ágiles en Webtronic Labs
-                        y la dirección en la implementación de Sigue® ERP para clientes de Zenitx Informática. Actualemnte en BairesDev, coordino
-                        múltiples equipos distribuidos, equilibrando plazos ajustados y expectativas de calidad para
-                        maximizar el retorno de inversión y la satisfacción del usuario final.
-                    </p>
-
-                    <p>
-                        Mi enfoque se basa en tres pilares fundamentales: resultados medibles, liderazgo centrado en las personas y
-                        mejora continua. Creo en la transparencia y la colaboración como motores de alto
-                        rendimiento, y por eso acompaño a cada profesional y equipo con coaching personalizado,
-                        dinámicas prácticas y métricas claras que evidencian el progreso. Si buscas transformar tu
-                        forma de trabajar, reducir tiempos de entrega y descubrir nuevas oportunidades de
-                        crecimiento, hablemos: juntos vamos a convertir desafíos técnicos y organizacionales en
-                        historias de éxito.
-                    </p>
-                </div>
-
-                <div class="about-image">
-                    <img src="images/airport2024.jpeg" alt="Eric Concha 2024">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Coaching Section -->
-    <section id="coaching" class="section section-dark">
-        <div class="container">
-            <div class="section-header">
-                <h2>Equipos de Alto Rendimiento & Liderazgo</h2>
-                <p class="section-subtitle">Impulso la excelencia operacional y humana, diseñando el marco de trabajo
-                    que mejor calce con tu negocio.</p>
-            </div>
-
-            <div class="coaching-content">
-                <div class="coaching-philosophy">
-                    <div class="philosophy-card">
-                        <h3>Mi propuesta</h3>
-                        <p>Desde mentoría uno a uno hasta la creación de una metodología de trabajo a medida, combino
-                            enfoques formales y dinámicas prácticas para lograr mejoras reales en <strong>productividad,
-                                comunicación y adaptabilidad</strong>. Cada paso se ajusta a tu cultura organizacional y
-                            a los retos específicos de tu equipo.</p>
-                    </div>
-                </div>
-
-                <div class="coaching-types">
-                    <div class="coaching-card">
-                        <div class="card-icon">🎯</div>
-                        <h4>Acompañamiento Directivo</h4>
-                        <p>Sesiones individuales con líderes para definir visión, metas y plan de acción, con revisiones
-                            periódicas para asegurar el avance.</p>
-                    </div>
-
-                    <div class="coaching-card">
-                        <div class="card-icon">🤝</div>
-                        <h4>Colaboración de Equipo</h4>
-                        <p>Talleres interactivos (Liberating Structures, simulaciones, dinámicas de rol) que refuerzan
-                            la confianza, el alineamiento estratégico y la resolución de conflictos.</p>
-                    </div>
-
-                    <div class="coaching-card">
-                        <div class="card-icon">⚙️</div>
-                        <h4>Procesos a Medida</h4>
-                        <p>Implemento Scrum, Kanban u otros marcos, o diseño un modelo híbrido propio, con
-                            indicadores clave (lead time, ciclo de vida de tareas, nivel de satisfacción) para medir y
-                            optimizar el rendimiento.</p>
-                    </div>
-                </div>
-
-                <div class="services-section">
-                    <h3>Mi enfoque en 4 pasos</h3>
-                    <div class="services-grid">
-                        <div class="service-card">
-                            <h4>1. Exploración inicial</h4>
-                            <p>Diagnóstico de procesos, cultura y objetivos de negocio.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4>2. Diseño de la metodología</h4>
-                            <p>Definición de un marco de trabajo adaptado a tus prioridades y recursos.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4>3. Implementación práctica</h4>
-                            <p>Talleres, mentorías y ajustes en vivo dentro de tus proyectos.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4>4. Seguimiento y ajuste</h4>
-                            <p>Monitoreo de KPIs, sesiones de feedback y refinamiento continuo para garantizar la mejora
-                                constante.</p>
-                        </div>
-                    </div>
-                </div>
+            <p class="hero-name">Eric Concha · Gestión de proyectos de software</p>
+            <h1>Ayudo a equipos de software distribuidos a coordinar sus entregas.</h1>
+            <p class="hero-description">
+                Trabajo con líderes que necesitan ordenar prioridades, detectar riesgos a tiempo y darles a sus
+                clientes claridad sobre el avance.
+            </p>
+            <div class="hero-buttons">
+                <a href="https://tally.so/r/9q18X1" class="btn-primary">Cuéntame sobre tu proyecto</a>
+                <a href="#portfolio" class="btn-secondary">Ver proyectos</a>
             </div>
         </div>
     </section>
@@ -251,51 +95,42 @@
     <section id="portfolio" class="section">
         <div class="container">
             <div class="section-header">
-                <h2>Experiencia</h2>
-                <p class="section-subtitle">Casos reales de liderazgo, gestión de proyectos y transformación de equipos
-                    en empresas tecnológicas.</p>
+                <h2>Proyectos y resultados</h2>
             </div>
 
             <div class="portfolio-grid">
                 <!-- BairesDev Case Study -->
                 <article class="case-study-card">
                     <div class="case-image">
-                        <img src="images/eric-perfil2024.jpeg" alt="BairesDev Desarrollo de Software">
-                        <div class="case-overlay">
-                            <span class="case-tag">Project Manager</span>
-                        </div>
+                        <img src="images/eric-perfil2024.jpeg" alt="Eric Concha" loading="lazy">
                     </div>
                     <div class="case-content">
                         <div class="case-header">
-                            <h3>BairesDev — Technology Outsourcing Solutions</h3>
-                            <p class="case-period">Septiembre 2024 – Actualidad | Remoto</p>
+                            <h3>BairesDev · Gestión de más de 8 proyectos de software en paralelo</h3>
+                            <p class="case-period">Project Manager · Septiembre de 2024 – Actualidad · Remoto</p>
                         </div>
-                        <p class="case-description">
-                            Como <strong>Project Manager</strong> en BairesDev lidero la planificación, ejecución y
-                            cierre de proyectos para clientes de EE. UU. Coordino un equipo multicultural
-                            (desarrolladores, QA, UI/UX) y sirvo de nexo con stakeholders, garantizando visibilidad y
-                            alineamiento continuo.
-                        </p>
+                        <div class="case-description">
+                            <p>
+                                Gestiono proyectos de software para clientes de EE. UU., tanto con equipos dedicados
+                                como en modalidad de <em>staff augmentation</em>. Con los clientes, convierto necesidades
+                                de negocio en alcance, prioridades y criterios de aceptación. Con desarrollo, QA y
+                                diseño, coordino el trabajo desde la estimación hasta la salida a producción y evalúo
+                                cómo los cambios de alcance afectan los plazos y la calidad.
+                            </p>
+                            <p>
+                                También gestiono la relación con los clientes y acompaño a los ingenieros en su trabajo
+                                con cada cuenta. Hago seguimiento a su desempeño y carga de trabajo, intervengo ante
+                                bloqueos y coordino con los responsables de cuenta cuando un riesgo requiere ajustar el
+                                plan o reforzar el equipo.
+                            </p>
+                        </div>
                         <div class="case-metrics">
                             <div class="metric">
-                                <span class="metric-icon">🚀</span>
-                                <span class="metric-text">Gestión simultánea de 8+ proyectos, asegurando entregas on
-                                    time</span>
-                            </div>
-                            <div class="metric">
-                                <span class="metric-icon">📈</span>
-                                <span class="metric-text">Alto nivel de cumplimiento de KPIs internos/externos</span>
-                            </div>
-                            <div class="metric">
-                                <span class="metric-icon">🤝</span>
-                                <span class="metric-text">Comunicación fluida con clientes, con reuniones de seguimiento
-                                    semanales y reportes de avance</span>
-                            </div>
-                            <div class="metric">
-                                <span class="metric-icon">⚙️</span>
-                                <span class="metric-text">Automatización de workflows usando Notion, Make.com, LLMs,
-                                    reduciendo trabajo repetitivo y enfocándome en mantener el equipo/clientes
-                                    satisfechos</span>
+                                <span class="metric-icon" aria-hidden="true">⚙️</span>
+                                <span class="metric-text"><strong>Mejora operativa</strong> · Uso agentes de IA para
+                                    organizar pendientes y preparar borradores de reportes. Valido la información con
+                                    los equipos antes de compartirla y dedico el tiempo que ahorro a resolver bloqueos
+                                    y coordinar las entregas.</span>
                             </div>
                         </div>
                     </div>
@@ -304,28 +139,22 @@
                 <!-- Gloria AI Case Study -->
                 <article class="case-study-card">
                     <div class="case-image">
-                        <img src="images/eric-gloria.png" alt="Gloria AI en eMerge Americas 2024">
+                        <img src="images/eric-gloria.png" alt="Gloria AI en eMerge Americas 2024" loading="lazy">
                         <div class="case-overlay">
                             <span class="case-tag">Product Owner</span>
                         </div>
                     </div>
                     <div class="case-content">
                         <div class="case-header">
-                            <h3>Gloria AI — Asistente de IA para Calificación de Leads</h3>
+                            <h3>Gloria AI: más de 1.000 registros en dos meses</h3>
                             <p class="case-period">Abril 2023 – Julio 2024 | Miami, EE. UU. (Remoto)</p>
                         </div>
                         <p class="case-description">
-                            Como <strong>Product Owner</strong> llevé a Gloria AI desde su concepción hasta su
-                            lanzamiento. Gestioné un backlog de 900+ items, definí la visión del
-                            producto junto al CEO y lideré un equipo multicultural de desarrolladores y diseñadores.
-                            Presenté la plataforma en <strong>eMerge Americas 2024</strong>.
+                            Llevé este asistente de IA para calificar leads de la idea al lanzamiento. Definí la visión
+                            con el CEO, prioricé el trabajo de desarrollo y diseño, y presenté el producto en
+                            <strong>eMerge Americas 2024</strong>.
                         </p>
                         <div class="case-metrics">
-                            <div class="metric">
-                                <span class="metric-icon">📈</span>
-                                <span class="metric-text">Aumentamos la base de usuarios a más de 1.000 registrados en 2
-                                    meses</span>
-                            </div>
                             <div class="metric">
                                 <span class="metric-icon">⏱️</span>
                                 <span class="metric-text">Resolvimos el 90% de tickets de soporte en menos de 2
@@ -425,13 +254,101 @@
         </div>
     </section>
 
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sobre mí</h2>
+                <p class="section-subtitle">Más de una década transformando equipos y proyectos de software</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Más de doce años fomentando la innovación y la eficiencia en cada proyecto de software que
+                        lidero. A lo largo de mi carrera he tenido el privilegio de gestionar más de 50 iniciativas
+                        para clientes de Estados Unidos y América Latina: desde el diseño y lanzamiento de una
+                        plataforma de IA en Gloria AI hasta la optimización de operaciones ágiles en Webtronic Labs
+                        y la dirección en la implementación de Sigue® ERP para clientes de Zenitx Informática. Actualmente en BairesDev, coordino
+                        múltiples equipos distribuidos, equilibrando plazos ajustados y expectativas de calidad para
+                        maximizar el retorno de inversión y la satisfacción del usuario final.
+                    </p>
+
+                    <p id="coaching">
+                        Cuando las prioridades cambian, se acumulan bloqueos o el equipo y el cliente tienen
+                        expectativas distintas, ayudo a quienes lideran el proyecto a acordar qué se entrega primero,
+                        quién toma cada decisión y cómo se comunica el avance.
+                    </p>
+                </div>
+
+                <div class="about-image">
+                    <img src="images/airport2024.jpeg" alt="Eric Concha 2024">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cómo trabajo -->
+    <section id="habilidades" class="section section-light" aria-labelledby="work-heading">
+        <div class="container">
+            <h2 id="work-heading">Cómo trabajo</h2>
+
+            <div class="work-practices">
+                <div>
+                    <h3>Del objetivo a producción</h3>
+                    <p>Traduzco necesidades de negocio en alcance, prioridades y criterios de aceptación.
+                        Coordino a desarrollo, QA y diseño desde la estimación hasta la salida a producción.</p>
+                </div>
+                <div>
+                    <h3>Equipos, clientes y riesgos</h3>
+                    <p>Hago seguimiento a la carga del equipo e intervengo cuando hay bloqueos.
+                        Si cambia el alcance, explico al cliente cómo afecta los plazos y la calidad.</p>
+                </div>
+                <div>
+                    <h3>Automatización del seguimiento</h3>
+                    <p>Uso agentes de IA para organizar pendientes y preparar reportes que valido con el equipo
+                        antes de compartir. Creé <a href="#herramientas">PMToolkit</a> para detectar qué tickets
+                        requieren atención y seguir el avance del sprint en Jira.</p>
+                </div>
+            </div>
+
+            <div class="agent-workflow">
+                <div class="agent-workflow-intro">
+                    <h3>Desarrollo de software con agentes de IA</h3>
+                    <p>Automatizo el flujo desde el discovery hasta el despliegue en producción.</p>
+                    <p>Trabajo con Claude Code y Codex para ejecutar tareas de desarrollo y uso Orca para
+                        coordinar a los agentes y revisar el avance.</p>
+                </div>
+                <ol class="agent-workflow-steps">
+                    <li>
+                        <h4>Discovery y especificaciones</h4>
+                        <p>Los agentes investigan el problema y el código. Documentan el alcance, los criterios de
+                            aceptación y el plan de implementación. El equipo revisa esos documentos antes de
+                            implementar.</p>
+                    </li>
+                    <li>
+                        <h4>Implementación y CI</h4>
+                        <p>Los agentes implementan los cambios, escriben pruebas y las ejecutan. El pipeline de CI
+                            corre las pruebas automatizadas y exige la revisión humana de los cambios antes de que
+                            puedan pasar a QA.</p>
+                    </li>
+                    <li>
+                        <h4>Validación en QA y despliegue</h4>
+                        <p>El pipeline despliega automáticamente en QA cuando las pruebas pasan y se aprueban los
+                            cambios. El equipo valida el resultado contra los criterios de aceptación y, tras esa
+                            aprobación, el pipeline despliega a producción.</p>
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
     <!-- Herramientas Section — PMToolkit CTA -->
     <section id="herramientas" class="section section-dark">
         <div class="container">
             <div class="section-header">
                 <h2>Herramientas</h2>
-                <p class="section-subtitle">Soluciones de software creadas para optimizar el trabajo diario de Project
-                    Managers y equipos.</p>
+                <p class="section-subtitle">Herramientas que he creado para resolver problemas del trabajo diario
+                    de los equipos de software.</p>
             </div>
 
             <div class="tools-content">
@@ -443,8 +360,10 @@
                     <div class="tool-cta-body">
                         <div class="tool-cta-text">
                             <h3>PMToolkit</h3>
-                            <p class="tool-cta-tagline">Recupera el control de Jira (y de tu tiempo) 🚀</p>
-                            <p>Deja de pelear con la herramienta. PMToolkit añade silenciosamente las piezas que Project Managers y Team Leads necesitan para <strong>liderar proyectos</strong>, no solo para administrar tickets.</p>
+                            <p class="tool-cta-tagline">Seguimiento de sprints y compromisos en Jira</p>
+                            <p>Creé PMToolkit para reunir en Jira las notas de seguimiento, los recordatorios y las
+                                señales de GitHub que uso para detectar qué tickets necesitan atención y cómo avanza el
+                                sprint.</p>
                             <div class="tool-cta-pills">
                                 <span class="tool-pill">⏱️ Time in State</span>
                                 <span class="tool-pill">🔗 PR Detection</span>
@@ -607,116 +526,20 @@
         </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="habilidades" class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Habilidades & Competencias</h2>
-                <p class="section-subtitle">Experiencia técnica y habilidades interpersonales para liderar equipos de
-                    alto rendimiento</p>
-            </div>
-
-            <div class="skills-container">
-                <div class="skills-column">
-                    <h3>Habilidades Profesionales</h3>
-
-                    <div class="skill-category">
-                        <h4>Gestión Ágil</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Gestión de Proyectos Ágiles (Scrum, Kanban)</span>
-                            <span class="skill-tag">Planificación Estratégica & Roadmaps de Producto</span>
-                            <span class="skill-tag">Gestión de Backlog & Priorización</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h4>Herramientas</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Implementación de Herramientas Colaborativas (Notion, Asana,
-                                Slack)</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h4>Liderazgo</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Liderazgo de Equipos Remotos & Coaching</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h4>Tecnología</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Transformación Digital & Modernización de Stacks Tecnológicos</span>
-                            <span class="skill-tag">Integración de Inteligencia Artificial & Automatización</span>
-                            <span class="skill-tag">Desarrollo Frontend & Experiencia de Usuario</span>
-                            <span class="skill-tag">Configuración de Servidores Linux & Redes de Datos</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skills-column">
-                    <h3>Habilidades Personales</h3>
-
-                    <div class="skill-category">
-                        <h4>Interpersonales</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Liderazgo Empático & Comunicación Asertiva</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h4>Resolución</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Resolución de Conflictos & Negociación</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h4>Enfoque</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Enfoque en Resultados & Mejora Continua</span>
-                            <span class="skill-tag">Orientación al Cliente & Visión de Negocio</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h4>Colaboración</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Adaptabilidad & Manejo del Cambio</span>
-                            <span class="skill-tag">Trabajo en Equipo & Colaboración Multicultural</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h4>Organización</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Proactividad & Toma de Decisiones</span>
-                            <span class="skill-tag">Organización & Gestión Eficiente del Tiempo</span>
-                            <span class="skill-tag">Coaching Motivacional & Mentoría</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Contact Section -->
     <section id="contacto" class="section section-dark">
         <div class="container">
             <div class="section-header">
-                <h2>¿Necesitas ayuda en la gestión de tus equipos/proyectos de software?</h2>
-                <p class="section-subtitle">Si deseas mejorar la gestión de proyectos, potenciar a tus equipos remotos o
-                    recibir coaching individual, estoy aquí para ayudarte.</p>
+                <h2>Hablemos de tu proyecto de software</h2>
             </div>
 
             <div class="contact-content">
                 <div class="contact-card">
-                    <h3>Hablemos de tu proyecto</h3>
-                    <p>Cuéntame sobre tus desafíos y exploremos cómo puedo ayudarte a alcanzar tus objetivos.</p>
+                    <p>Cuéntame qué está desarrollando tu equipo y dónde necesita apoyo para avanzar. Podemos
+                        conversar sobre cómo organizar las entregas o acompañar a quienes las lideran.</p>
                     <a href="https://tally.so/r/9q18X1"
                         class="btn-primary">
-                        <span>Cuéntame lo que necesitas</span>
+                        <span>Cuéntame sobre tu proyecto</span>
                         <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
                             <path d="M4.16667 10H15.8333M15.8333 10L10.8333 5M15.8333 10L10.8333 15"
                                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
@@ -725,7 +548,7 @@
                 </div>
 
                 <div class="contact-links">
-                    <h3>Sígueme en:</h3>
+                    <h3>Encuéntrame también en</h3>
                     <div class="social-links">
                         <a href="https://www.linkedin.com/in/ericconcha/" target="_blank" class="social-link">
                             <span>LinkedIn</span>
@@ -743,12 +566,9 @@
     <section class="section section-cta-banner">
         <div class="container">
             <div class="cta-banner-content">
-                <h2>¿Necesitas una solución de software de principio a fin, automatizar un área corporativa o
-                    implementar un CRM?</h2>
-                <p>He fundado <strong>BluCS</strong>, una agencia de tecnología y automatización empresarial donde
-                    aplicamos estas mismas metodologías ágiles de alto impacto para escalar negocios a nivel
-                    corporativo. Si necesitas ejecución técnica respaldada por mi metodología, mi equipo construirá tu
-                    producto en meses, no años.</p>
+                <h2>¿Buscas un equipo para construir tu solución?</h2>
+                <p>Fundé <strong>BluCS</strong> para desarrollar productos de software, automatizar procesos e
+                    implementar CRM con un equipo técnico.</p>
                 <a href="https://blucs.cl" target="_blank" class="btn-primary btn-blucs">
                     <span>Conocer BluCS.cl</span>
                     <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
@@ -787,7 +607,8 @@
 
         navToggle.addEventListener('click', () => {
             navToggle.classList.toggle('active');
-            navMenu.classList.toggle('active');
+            const isOpen = navMenu.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', String(isOpen));
         });
 
         // Close mobile menu when clicking on a link
@@ -795,6 +616,7 @@
             link.addEventListener('click', () => {
                 navToggle.classList.remove('active');
                 navMenu.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
             });
         });
 
@@ -839,20 +661,6 @@
         // Auto-rotate testimonials
         setInterval(nextTestimonial, 6000);
 
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
         // Add scroll effect to navbar
         window.addEventListener('scroll', () => {
             const navbar = document.querySelector('.navbar');
@@ -878,7 +686,7 @@
         }, observerOptions);
 
         // Observe elements for animation
-        document.querySelectorAll('.case-study-card, .coaching-card, .service-card, .testimonial-card, .skill-category').forEach(el => {
+        document.querySelectorAll('.testimonial-card').forEach(el => {
             observer.observe(el);
         });
     </script>
