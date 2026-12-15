@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es-CL"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo diseñé una fábrica de software con IA | Eric Concha</title>
+<meta name="description" content="Mi experiencia coordinando agentes de IA, decisiones de producto y revisión humana para que un equipo pueda desarrollar software con autonomía.">
+<link rel="canonical" href="https://ericconcha.com/fabrica-de-software/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cómo diseñé una fábrica de software con IA | Eric Concha">
+<meta property="og:description" content="Mi experiencia coordinando agentes de IA, decisiones de producto y revisión humana para que un equipo pueda desarrollar software con autonomía.">
+<meta property="og:url" content="https://ericconcha.com/fabrica-de-software/">
+<link rel="stylesheet" href="/fabrica-de-software/style.css">
+
+</head><body>
+<nav class="wrap" aria-label="Principal"><a class="brand" href="https://ericconcha.com/">Eric Concha</a><a href="https://ericconcha.com/#habilidades">Cómo trabajo</a></nav>
+<main><header><div class="wrap"><small>Gestión de proyectos de software</small><h1>Cómo diseñé una fábrica de software para mi equipo</h1><p>Al principio de cada tarea abría Claude Code, le pedía que buscara un issue y empezábamos a trabajar. Después, casi todo lo que hacía era responder preguntas. Me interesaba seguir tomando esas decisiones. Lo que me preguntaba era por qué el equipo tenía que esperarme para empezar.</p>
+<p>Construí un sistema para que los agentes pudieran avanzar con el trabajo aprobado y pedir ayuda cuando la necesitaran. Hoy el equipo lleva el proyecto y yo intervengo cuando hace falta mejorar la fábrica.</p>
+<a class="cta" href="https://tally.so/r/9q18X1">Conversemos sobre tu equipo</a></div></header>
+<section><h2>El trabajo de coordinación que automaticé</h2><p>Configuré dos asistentes en Orca. Uno responde preguntas sobre el sistema y prepara resúmenes ejecutivos. El otro ayuda al Product Owner a planificar, revisar dependencias y redactar tareas que alguien pueda entender sin leer toda la conversación de Slack.</p>
+<p>Para coordinar el desarrollo programé el Vigilante en Python. Relaciona cada tarea de GitHub con una sesión de Claude Code, un directorio de trabajo aislado y un hilo de Slack. Esa relación permite pausar el trabajo y retomarlo después de una respuesta sin tener que explicar el problema desde cero.</p>
+<ol><li>El equipo define el alcance y aprueba la tarea.</li><li>El Vigilante detecta la asignación e inicia el trabajo.</li><li>Si falta una decisión, el agente pregunta y espera.</li><li>Una persona revisa la entrega y decide si se integra.</li></ol></section>
+<section><h2>Dos pantallas que cambiaron nuestra forma de planificar</h2><p>Una vez, el asistente dio por listo un requerimiento para construir dos pantallas. La documentación decía que la API ya existía. Le pedí que comprobara qué podía hacer realmente.</p>
+<p>El historial de cambios permitía pasar de una página a otra, pero carecía de los cuatro filtros que acabábamos de acordar. También faltaba la operación para invitar usuarios. Dividimos el trabajo en tres entregas y dejamos explícito en qué orden debían integrarse.</p>
+<p>Esa misma noche cambiamos las instrucciones del asistente. Desde entonces, cuando un requisito depende de una capacidad existente, tiene que buscarla en el código y mostrar dónde la verificó.</p></section>
+<section><h2>Cuando programar dejó de ser lo más lento</h2><p>La revisión se convirtió en el cuello de botella. Para ahorrar tiempo a quien revisaba, hice que el agente abriera la aplicación con una cuenta de prueba y dejara capturas en la misma solicitud donde proponía integrar el código.</p>
+<p>Una prueba puede confirmar que el sistema rechazó un formulario. La captura permite ver si la persona que lo completó entendería qué campo debe corregir. Así el equipo puede comprobar el resultado técnico y la experiencia de uso en una misma revisión.</p></section>
+<section><h2>Preguntas frecuentes</h2><details><summary>¿Qué sigue decidiendo una persona?</summary>
+<p>El equipo define las prioridades, resuelve dudas de negocio y aprueba los cambios. Si cambia el alcance de una tarea, el Product Owner vuelve a revisarlo antes de autorizar el desarrollo.</p>
+</details>
+<details><summary>¿Por dónde empezarías con un equipo que ya usa IA?</summary>
+<p>Miraría la última entrega. ¿Cuánto tiempo se fue en aclarar el pedido, esperar respuestas o preparar el entorno para revisar una pantalla? Elegiría una de esas demoras y comprobaría después cuánto cambió.</p>
+</details></section>
+<section><h2>¿Dónde se detienen las entregas de tu equipo?</h2><p>Cuéntame qué pasó con la última funcionalidad que se demoró más de lo previsto. Podemos revisar juntos en qué punto se perdió tiempo y qué decisión conviene mantener en manos del equipo.</p>
+<a class="cta" href="https://tally.so/r/9q18X1">Conversemos sobre tu equipo</a></section></main>
+<footer><span>Eric Concha</span><a href="https://ericconcha.com/">Ir a la portada →</a></footer>
+</body></html>

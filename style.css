@@ -1286,3 +1286,7 @@ button.nav-toggle span {
     }
     
 }
+
+.agent-workflow-link { color: #bfdbfe; text-decoration: underline; text-underline-offset: 4px; }
+.agent-workflow-link:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+#fabrica-de-software { scroll-margin-top: 100px; }

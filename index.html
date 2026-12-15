@@ -311,33 +311,20 @@
                 </div>
             </div>
 
-            <div class="agent-workflow">
-                <div class="agent-workflow-intro">
-                    <h3>Desarrollo de software con agentes de IA</h3>
-                    <p>Automatizo el flujo desde el discovery hasta el despliegue en producción.</p>
-                    <p>Trabajo con Claude Code y Codex para ejecutar tareas de desarrollo y uso Orca para
-                        coordinar a los agentes y revisar el avance.</p>
-                </div>
-                <ol class="agent-workflow-steps">
-                    <li>
-                        <h4>Discovery y especificaciones</h4>
-                        <p>Los agentes investigan el problema y el código. Documentan el alcance, los criterios de
-                            aceptación y el plan de implementación. El equipo revisa esos documentos antes de
-                            implementar.</p>
-                    </li>
-                    <li>
-                        <h4>Implementación y CI</h4>
-                        <p>Los agentes implementan los cambios, escriben pruebas y las ejecutan. El pipeline de CI
-                            corre las pruebas automatizadas y exige la revisión humana de los cambios antes de que
-                            puedan pasar a QA.</p>
-                    </li>
-                    <li>
-                        <h4>Validación en QA y despliegue</h4>
-                        <p>El pipeline despliega automáticamente en QA cuando las pruebas pasan y se aprueban los
-                            cambios. El equipo valida el resultado contra los criterios de aceptación y, tras esa
-                            aprobación, el pipeline despliega a producción.</p>
-                    </li>
-                </ol>
+            <div class="agent-workflow" id="fabrica-de-software">
+              <div class="agent-workflow-intro">
+                <h3>Cómo integré agentes de IA en un equipo de desarrollo</h3>
+                <p>Antes, tenía que abrir Claude Code para iniciar cada tarea. Construí una fábrica de software para que el equipo pudiera planificar, desarrollar y revisar cada entrega sin depender de mí.</p>
+                <p><a class="agent-workflow-link" href="/fabrica-de-software/">Ver cómo funciona la fábrica →</a></p>
+              </div>
+              <ol class="agent-workflow-steps">
+                <li><h4>Definir qué hay que construir</h4>
+                  <p>Un asistente ayuda al Product Owner a comprobar qué existe en el código y a escribir criterios de aceptación. El equipo decide el alcance.</p></li>
+                <li><h4>Retomar el trabajo después de una pregunta</h4>
+                  <p>Programé un servicio en Python, el Vigilante, que detecta tareas aprobadas y asignadas. Si falta una decisión, el agente pregunta por Slack y retoma la sesión cuando recibe la respuesta.</p></li>
+                <li><h4>Facilitar la revisión humana</h4>
+                  <p>El equipo revisa el código junto a los resultados de las pruebas y las capturas de las pantallas. Una persona decide si el cambio está listo para integrarse.</p></li>
+              </ol>
             </div>
         </div>
     </section>

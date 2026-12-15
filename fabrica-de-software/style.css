@@ -1,0 +1,23 @@
+:root{--ink:#172554;--accent:#b45309;--pale:#f1f5f9;--font:Georgia, serif}
+*{box-sizing:border-box}body{margin:0;font:17px/1.65 Inter,Arial,sans-serif;color:#253442}
+a{color:var(--accent);text-underline-offset:4px}a:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+.wrap,section,footer{width:min(1080px,88%);margin:auto}nav,footer{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0}
+nav a,footer a{font-size:15px;font-weight:bold}.brand{font:700 26px var(--font);text-decoration:none;color:var(--ink)}
+header{background:var(--pale);padding:clamp(40px,7vw,96px) 0}small{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+h1,h2,h3{color:var(--ink);text-wrap:balance}h1,h2{font-family:var(--font);line-height:1.13;letter-spacing:-.035em}
+h1{font-size:clamp(37px,5vw,66px);margin:18px 0 26px;max-width:25ch}
+h2{font-size:clamp(29px,3.4vw,43px);margin:0 0 24px}h3{font-size:21px;line-height:1.35;margin:32px 0 6px}
+p{max-width:72ch;margin:0 0 16px}header p{font-size:clamp(18px,1.65vw,21px);max-width:68ch}
+section{padding:clamp(38px,5vw,70px) 0;border-bottom:1px solid #d4dfe4}
+.cta{display:inline-block;background:var(--ink);color:white;font-weight:700;padding:13px 22px;border-radius:8px;margin:14px 20px 0 0;text-decoration:none}
+.cta:hover{background:var(--accent)}.cta+.cta{background:none;color:var(--ink);text-decoration:underline;padding-left:0}
+ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin:34px 0 0;padding:0;counter-reset:steps}
+li{border-top:2px solid var(--accent);counter-increment:steps;padding-top:12px;font-size:16px}
+li:before{display:block;content:counter(steps,decimal-leading-zero);color:var(--accent);font-size:24px;font-weight:bold;margin-bottom:8px}
+details{border-top:1px solid #d4dfe4;padding:16px 0}summary{cursor:pointer;font-weight:bold;color:var(--ink)}details p{margin:12px 0 0}
+section:last-child{background:var(--pale);width:100%;padding-inline:max(6%,(100% - 1080px)/2)}
+@media(max-width:820px){ol{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){ol{grid-template-columns:1fr;gap:16px}li{display:grid;grid-template-columns:42px 1fr}nav a,footer{font-size:14px}.brand{font-size:22px}.cta{margin-right:0;font-size:16px}}
+
+summary:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+@media(max-width:540px){nav,footer{flex-wrap:wrap}}
