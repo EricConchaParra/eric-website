@@ -8,19 +8,54 @@
 <meta property="og:title" content="Cómo diseñé una fábrica de software con IA | Eric Concha">
 <meta property="og:description" content="Mi experiencia coordinando agentes de IA, decisiones de producto y revisión humana para que un equipo pueda desarrollar software con autonomía.">
 <meta property="og:url" content="https://ericconcha.com/fabrica-de-software/">
+<link rel="stylesheet" href="/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/images/logos/ec-logo-white.png">
 <link rel="stylesheet" href="/fabrica-de-software/style.css">
 
 </head><body>
-<nav class="wrap" aria-label="Principal"><a class="brand" href="https://ericconcha.com/">Eric Concha</a><a href="https://ericconcha.com/#habilidades">Cómo trabajo</a></nav>
-<main><header><div class="wrap"><small>Gestión de proyectos de software</small><h1>Cómo diseñé una fábrica de software para mi equipo</h1><p>Al principio de cada tarea abría Claude Code, le pedía que buscara un issue y empezábamos a trabajar. Después, casi todo lo que hacía era responder preguntas. Me interesaba seguir tomando esas decisiones. Lo que me preguntaba era por qué el equipo tenía que esperarme para empezar.</p>
+    <nav class="navbar" aria-label="Principal">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="/images/logos/ec-logo-white.png" alt="Eric Concha Logo">
+            </div>
+            <ul class="nav-menu" id="site-menu">
+                <li><a href="/#home">Inicio</a></li>
+                <li><a href="/#portfolio">Proyectos</a></li>
+                <li><a href="/#about">Sobre mí</a></li>
+                <li><a href="/#herramientas">Herramientas</a></li>
+                <li><a href="/#testimonios">Testimonios</a></li>
+                <li><a href="/#contacto" class="nav-cta">Conversemos</a></li>
+            </ul>
+            <button type="button" class="nav-toggle" aria-label="Menú" aria-controls="site-menu"
+                aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+<main class="factory-page"><header><div class="wrap"><small>Gestión de proyectos de software</small><h1>Cómo diseñé una fábrica de software para mi equipo</h1><p>Al principio de cada tarea abría Claude Code, le pedía que buscara un issue y empezábamos a trabajar. Después, casi todo lo que hacía era responder preguntas. Me interesaba seguir tomando esas decisiones. Lo que me preguntaba era por qué el equipo tenía que esperarme para empezar.</p>
 <p>Construí un sistema para que los agentes pudieran avanzar con el trabajo aprobado y pedir ayuda cuando la necesitaran. Hoy el equipo lleva el proyecto y yo intervengo cuando hace falta mejorar la fábrica.</p>
 <a class="cta" href="https://tally.so/r/9q18X1">Conversemos sobre tu equipo</a></div></header>
 <section><h2>El trabajo de coordinación que automaticé</h2><p>Configuré dos asistentes en Orca. Uno responde preguntas sobre el sistema y prepara resúmenes ejecutivos. El otro ayuda al Product Owner a planificar, revisar dependencias y redactar tareas que alguien pueda entender sin leer toda la conversación de Slack.</p>
 <p>Para coordinar el desarrollo programé el Vigilante en Python. Relaciona cada tarea de GitHub con una sesión de Claude Code, un directorio de trabajo aislado y un hilo de Slack. Esa relación permite pausar el trabajo y retomarlo después de una respuesta sin tener que explicar el problema desde cero.</p>
 <ol><li>El equipo define el alcance y aprueba la tarea.</li><li>El Vigilante detecta la asignación e inicia el trabajo.</li><li>Si falta una decisión, el agente pregunta y espera.</li><li>Una persona revisa la entrega y decide si se integra.</li></ol></section>
-<section><h2>Dos pantallas que cambiaron nuestra forma de planificar</h2><p>Una vez, el asistente dio por listo un requerimiento para construir dos pantallas. La documentación decía que la API ya existía. Le pedí que comprobara qué podía hacer realmente.</p>
-<p>El historial de cambios permitía pasar de una página a otra, pero carecía de los cuatro filtros que acabábamos de acordar. También faltaba la operación para invitar usuarios. Dividimos el trabajo en tres entregas y dejamos explícito en qué orden debían integrarse.</p>
-<p>Esa misma noche cambiamos las instrucciones del asistente. Desde entonces, cuando un requisito depende de una capacidad existente, tiene que buscarla en el código y mostrar dónde la verificó.</p></section>
+<section aria-labelledby="system-heading"><h2 id="system-heading">La lógica de todo el sistema</h2>
+<p>La fábrica conecta el conocimiento del proyecto, las decisiones del equipo y la ejecución de los agentes. GitHub conserva las tareas y las propuestas de código; Slack permite resolver preguntas; Orca facilita la consulta y la planificación; y el Vigilante coordina cuándo iniciar, pausar o retomar el desarrollo.</p>
+<h3>1. Entender y preparar el trabajo</h3>
+<p>El asistente de consulta ayuda al equipo a entender el sistema. El asistente de planificación acompaña al Product Owner para convertir una necesidad en una tarea: comprueba las capacidades existentes en el código, identifica dependencias y deja por escrito el alcance y los criterios de aceptación. Una persona autoriza la tarea y su asignación al agente.</p>
+<h3>2. Activar una tarea aprobada</h3>
+<p>El Vigilante consulta periódicamente las tareas abiertas, aprobadas y asignadas. Comprueba si ya existe una entrega y si hay capacidad disponible antes de iniciar otro trabajo. Para cada tarea vincula una sesión de Claude Code, una rama, una copia de trabajo aislada y un hilo de conversación.</p>
+<h3>3. Desarrollar, preguntar y retomar</h3>
+<p>El agente trabaja con los requisitos y la documentación del proyecto. Si encuentra una ambigüedad que requiere una decisión, registra la pregunta en GitHub y Slack y deja el trabajo en espera. El Vigilante detecta la respuesta y reanuda la sesión con el contexto conservado. Si se retira la aprobación o la asignación, detiene el trabajo correspondiente.</p>
+<h3>4. Comprobar la entrega y corregir</h3>
+<p>Antes de proponer la integración, el agente ejecuta las pruebas pertinentes y prepara evidencia para los criterios acordados. Los cambios de interfaz incluyen capturas y recorridos en navegador. La propuesta de código reúne el resultado, las pruebas y las decisiones; la integración continua vuelve a ejecutar los controles. Los fallos y los comentarios de revisión alimentan una nueva ronda de correcciones.</p>
+<h3>5. Integrar y validar una versión</h3>
+<p>Una persona revisa la evidencia y decide si integra el cambio. Si la entrega es parcial, el Vigilante puede retomar lo pendiente sobre el código actualizado. El despliegue a QA se solicita por separado para una versión concreta y permite comprobarla con pruebas de humo y capturas. Integrar código, cerrar una tarea y desplegar una versión son estados distintos.</p>
+<h3>Conservar el contexto entre cada paso</h3>
+<p>La relación entre tarea, conversación, sesión, rama, propuesta de código y resultados permite recuperar un trabajo interrumpido sin empezar de cero. Las reglas de negocio y las decisiones quedan documentadas para que el equipo pueda continuar. Las personas mantienen las prioridades, las decisiones de negocio y la aprobación de las entregas.</p>
+</section>
 <section><h2>Cuando programar dejó de ser lo más lento</h2><p>La revisión se convirtió en el cuello de botella. Para ahorrar tiempo a quien revisaba, hice que el agente abriera la aplicación con una cuenta de prueba y dejara capturas en la misma solicitud donde proponía integrar el código.</p>
 <p>Una prueba puede confirmar que el sistema rechazó un formulario. La captura permite ver si la persona que lo completó entendería qué campo debe corregir. Así el equipo puede comprobar el resultado técnico y la experiencia de uso en una misma revisión.</p></section>
 <section><h2>Preguntas frecuentes</h2><details><summary>¿Qué sigue decidiendo una persona?</summary>
@@ -31,5 +66,32 @@
 </details></section>
 <section><h2>¿Dónde se detienen las entregas de tu equipo?</h2><p>Cuéntame qué pasó con la última funcionalidad que se demoró más de lo previsto. Podemos revisar juntos en qué punto se perdió tiempo y qué decisión conviene mantener en manos del equipo.</p>
 <a class="cta" href="https://tally.so/r/9q18X1">Conversemos sobre tu equipo</a></section></main>
-<footer><span>Eric Concha</span><a href="https://ericconcha.com/">Ir a la portada →</a></footer>
-</body></html>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="/images/logos/ec-logo-white.png" alt="Eric Concha Logo">
+                </div>
+                <div class="footer-links-container">
+                    <div class="footer-mini-links">
+                        <a href="/icsconverter/index.html">🔗 ICS Converter (Free Tool)</a>
+                    </div>
+                    <p>© <span id="year"></span> Eric Concha. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const navToggle = document.querySelector('.nav-toggle');
+const navMenu = document.querySelector('.nav-menu');
+navToggle.addEventListener('click', () => {
+    navToggle.classList.toggle('active');
+    navToggle.setAttribute('aria-expanded', String(navMenu.classList.toggle('active')));
+});
+document.querySelectorAll('.nav-menu a').forEach(link => link.addEventListener('click', () => {
+    navToggle.classList.remove('active'); navMenu.classList.remove('active');
+    navToggle.setAttribute('aria-expanded', 'false');
+}));
+window.addEventListener('scroll', () => document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 100));
+</script></body></html>
